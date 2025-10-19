@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Space Shooter (Three.js)</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Three.js CDN -->
+  <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+</head>
+<body>
+  <div id="ui">
+    <div class="hud">
+      <div id="level">Level: 1</div>
+      <div id="score">Score: 0</div>
+      <div id="lives">Lives: 3</div>
+    </div>
+    <div id="powerups" class="powerups"></div>
+    <div id="badges" class="badges"></div>
+    <div id="startScreen" class="start-screen">
+      <div class="title">3D Space Shooter</div>
+      <div class="level-info">Level: <span id="startLevel">1</span></div>
+      <div class="controls-info">
+        <div>Move: WASD / Arrow Keys</div>
+        <div>Shoot: Space / J</div>
+      </div>
+      <button id="startButton" class="start-button" onclick="startGame()">Start Game</button>
+    </div>
+    <div id="overlay" class="hidden">
+      <div class="game-over">Game Over</div>
+      <div class="final-score">Score: <span id="finalScore">0</span></div>
+      <div class="hint">Press Enter to Restart</div>
+    </div>
+  </div>
+
+  <script src="src/main.js"></script>
+</body>
+</html>
+
